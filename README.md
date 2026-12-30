@@ -24,6 +24,7 @@ Besides, you'll probably end up with quite a few little breadboard crumbs anyway
 This is how you order them from JLCPCB. Upload the ZIP file to JLCPCB.com and, in the order form, select "Panel by JLCPCB".
 A small window will appear where you can enter the required details. Have a look at the example; it shows you the correct settings.
 You'll notice that JLCPCB charges an additional fee for V-cuts on small boards.
+The second fiel in the folder, BreadBoardCrumbs_2comp.zip, is a PCB with 2 componenets on it, meant for LED's. It is slightly longer and you can use it if you like.
 ## Step 2: Producing the Boards
 Well, once you've got all the bits and pieces, it's time to start soldering them together.
 Use your breadboard to get the pin headers at the correct spacing.
