@@ -1,3 +1,4 @@
+## Where do you need BreadBoardCrumbs for
 A very, very annoying issue when working with a breadboard is loose connections when using resistors, capacitors or LEDs.
 You take a resistor, a capacitor or an LED, bend the wires and push them into the holes of a breadboard.
 That's all very well, but then the circuit doesn't work because of an intermittent connection between a component and the board, or some other problem caused by poor contacts.
