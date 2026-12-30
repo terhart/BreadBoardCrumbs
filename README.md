@@ -41,3 +41,9 @@ Adding an extra LED to monitor an MCU output, for example, is a piece of cake.
 Just grab an LED board and a resistor board, plug them into your breadboard, and off you go!
 If you use a lot of LED/resistor combinations, the PCB is just large enough to accommodate an additional 1210 SMD component.
 This would require a redesigned PCB, which you would then have to order from JLCPCB, but it might be worth the effort.
+
+### Disclaimer
+This PCB design is provided "AS IS", without any warranty of any kind.
+The author accepts no responsibility for any damage, loss or injury resulting from the use, assembly or modification of this design.
+Use this design entirely at your own risk.
+By downloading or using these files, you accept these conditions.
