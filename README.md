@@ -47,3 +47,5 @@ This PCB design is provided "AS IS", without any warranty of any kind.
 The author accepts no responsibility for any damage, loss or injury resulting from the use, assembly or modification of this design.
 Use this design entirely at your own risk.
 By downloading or using these files, you accept these conditions.
+
+f you like to buy me a cup of coffee: https://paypal.me/JterHart856?locale.x=nl_NL&country.x=NL
